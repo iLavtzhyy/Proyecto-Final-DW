@@ -1,0 +1,13 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+
+# Node
+node_modules/
+
+# Configuración local
+.env
+
+# Archivos de usuario
+*.user
